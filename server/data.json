@@ -1,0 +1,21 @@
+{
+  "incomes": [
+    {
+      "id": "1",
+      "name": "Salary 1",
+      "total": 1000000
+    },
+    {
+      "id": "aebc",
+      "name": "anjay mabaar",
+      "total": "123444"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "0d5c",
+      "name": "pulpen",
+      "total": "100000000"
+    }
+  ]
+}
